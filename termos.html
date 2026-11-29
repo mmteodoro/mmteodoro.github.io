@@ -12,15 +12,22 @@
     h2 { font-size: 18px; color: #c7d2fe; margin-top: 28px; }
     a { color: #6ee7ff; overflow-wrap: anywhere; }
     li { margin-bottom: 6px; }
-    section + section { margin-top: 48px; padding-top: 24px; border-top: 1px solid #2c2f55; }
-    nav a { margin-right: 14px; }
+    .langs { display: flex; width: max-content; max-width: 100%; margin: 0 auto; padding: 4px; background: #131136; border: 1px solid #6366f1; border-radius: 99px; }
+    .langs a { padding: 6px 14px; border-radius: 99px; color: #c7d2fe; font-size: 14px; text-decoration: none; }
+    /* mostra só um idioma: o do endereço (#pt, #en ou #es); sem ele, português. Sem scripts. */
+    main > section[id] { display: none; scroll-margin-top: 100vh; }
+    #pt, main > section[id]:target { display: block; }
+    main:has(> #en:target, > #es:target) > #pt { display: none; }
+    .langs a[href="#pt"] { background: #4f46e5; color: #fff; }
+    main:has(> #en:target, > #es:target) .langs a[href="#pt"] { background: none; color: #c7d2fe; }
+    main:has(> #en:target) .langs a[href="#en"], main:has(> #es:target) .langs a[href="#es"] { background: #4f46e5; color: #fff; }
   </style>
 </head>
 <body>
   <main>
-    <nav><a href="#pt">Português</a><a href="#en">English</a><a href="#es">Español</a></nav>
+    <nav class="langs" aria-label="Idioma"><a href="#pt" hreflang="pt-BR">Português</a><a href="#en" hreflang="en">English</a><a href="#es" hreflang="es">Español</a></nav>
 
-    <section id="pt">
+    <section id="pt" lang="pt-BR">
       <h1>HexBounce: termos de uso</h1>
       <p>Versão preliminar de 29/11/2026, em revisão antes do lançamento. Veja também a <a href="privacidade.html#pt">política de privacidade</a>.</p>
 
