@@ -42,16 +42,16 @@ Escolha sua nave e dispute o território contra a inteligência artificial em pa
 
 Dá para começar como convidado e entrar com o Google quando quiser, para guardar o progresso.
 
-➡️ **[Como excluir sua conta](https://mmteodoro.github.io/hexbounce-site/excluir-conta.html)**
+➡️ **[Como excluir sua conta](https://mmteodoro.github.io/excluir-conta.html)**
 
 ---
 
 <div align="center">
 
 **English** · HexBounce is a hexagon conquest game for Android, currently in development.<br>
-[How to delete your account](https://mmteodoro.github.io/hexbounce-site/excluir-conta.html#en)
+[How to delete your account](https://mmteodoro.github.io/excluir-conta.html#en)
 
 **Español** · HexBounce es un juego de conquista de hexágonos para Android, en desarrollo.<br>
-[Cómo eliminar tu cuenta](https://mmteodoro.github.io/hexbounce-site/excluir-conta.html#es)
+[Cómo eliminar tu cuenta](https://mmteodoro.github.io/excluir-conta.html#es)
 
 </div>
