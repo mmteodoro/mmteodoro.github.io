@@ -42,7 +42,7 @@ Escolha sua nave e dispute o território contra a inteligência artificial em pa
 
 Dá para começar como convidado e entrar com o Google quando quiser, para guardar o progresso.
 
-➡️ **[Como excluir sua conta](https://mmteodoro.github.io/excluir-conta.html)**
+➡️ **[Como excluir sua conta](https://mmteodoro.github.io/excluir-conta.html#pt)** · **[Política de privacidade](https://mmteodoro.github.io/privacidade.html#pt)** · **[Termos de uso](https://mmteodoro.github.io/termos.html#pt)** · **[Pais e responsáveis](https://mmteodoro.github.io/pais.html#pt)**
 
 ---
 
